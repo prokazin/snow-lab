@@ -339,6 +339,37 @@
         "cut0": "assets/chanrich-flat148-cut0.webp",
         "cut1": "assets/chanrich-flat148-cut1.webp"
       }
+    },
+    {
+      "id": "chanrich-white-zow-40",
+      "brand": "CHANRICH",
+      "model": "ZOW белые",
+      "category": "boots",
+      "tag": "Сноубордические ботинки",
+      "size": "EU 40",
+      "flex": "",
+      "feature": "ZOW",
+      "price": 15500,
+      "desc": "Белые сноубордические ботинки CHANRICH с системой быстрой шнуровки ZOW, мягким внутренником и красной петлёй.",
+      "spec": [
+        [
+          "Размер",
+          "EU 40"
+        ],
+        [
+          "Шнуровка",
+          "ZOW"
+        ],
+        [
+          "Цвет",
+          "Белый"
+        ]
+      ],
+      "back": false,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/chanrich-white-zow-40-cut0.webp"
+      }
     }
   ]
 }
