@@ -370,6 +370,99 @@
       "images": {
         "cut0": "assets/chanrich-white-zow-40-cut0.webp"
       }
+    },
+    {
+      "id": "prime-black-lace-45",
+      "brand": "PRIME",
+      "model": "Чёрные / шнурки",
+      "category": "boots",
+      "tag": "Сноубордические ботинки",
+      "size": "EU 45",
+      "flex": "",
+      "feature": "Классическая шнуровка",
+      "price": 14000,
+      "desc": "Чёрные сноубордические ботинки PRIME с классической шнуровкой, светлым мягким внутренником и контрастной подошвой.",
+      "spec": [
+        [
+          "Размер",
+          "EU 45"
+        ],
+        [
+          "Шнуровка",
+          "Классическая"
+        ],
+        [
+          "Цвет",
+          "Чёрный"
+        ]
+      ],
+      "back": false,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/prime-black-lace-45-cut0.webp"
+      }
+    },
+    {
+      "id": "chanrich-pink-zow-38",
+      "brand": "CHANRICH",
+      "model": "ZOW розовые",
+      "category": "boots",
+      "tag": "Сноубордические ботинки",
+      "size": "EU 38",
+      "flex": "",
+      "feature": "ZOW",
+      "price": 15500,
+      "desc": "Розовые сноубордические ботинки CHANRICH с системой быстрой шнуровки ZOW, светлым внутренником и белой подошвой.",
+      "spec": [
+        [
+          "Размер",
+          "EU 38"
+        ],
+        [
+          "Шнуровка",
+          "ZOW"
+        ],
+        [
+          "Цвет",
+          "Розовый"
+        ]
+      ],
+      "back": false,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/chanrich-pink-zow-38-cut0.webp"
+      }
+    },
+    {
+      "id": "chanrich-kids-zow-34",
+      "brand": "CHANRICH",
+      "model": "ZOW детские",
+      "category": "boots",
+      "tag": "Детские сноубордические ботинки",
+      "size": "EU 34",
+      "flex": "",
+      "feature": "ZOW",
+      "price": 11900,
+      "desc": "Детские чёрные сноубордические ботинки CHANRICH с системой быстрой шнуровки ZOW и рельефной подошвой.",
+      "spec": [
+        [
+          "Размер",
+          "EU 34"
+        ],
+        [
+          "Шнуровка",
+          "ZOW"
+        ],
+        [
+          "Цвет",
+          "Чёрный"
+        ]
+      ],
+      "back": false,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/chanrich-kids-zow-34-cut0.webp"
+      }
     }
   ]
 }
