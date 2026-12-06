@@ -164,6 +164,181 @@
       ],
       "back": false,
       "stock": "unknown"
+    },
+    {
+      "id": "chanrich-lilac",
+      "brand": "CHANRICH",
+      "model": "Сиреневые",
+      "category": "bindings",
+      "tag": "Крепления для сноуборда",
+      "size": "M",
+      "flex": "",
+      "feature": "Два стрепа",
+      "price": 12500,
+      "desc": "Сиренево-голубые крепления CHANRICH с мягкой накладкой хайбэка, верхним и носочным стрепами.",
+      "spec": [
+        [
+          "Размер",
+          "M"
+        ],
+        [
+          "Цвет",
+          "Сиреневый / голубой"
+        ],
+        [
+          "Тип фиксации",
+          "Два стрепа"
+        ],
+        [
+          "Регулировка хайбэка",
+          "Есть"
+        ]
+      ],
+      "back": true,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/chanrich-lilac-cut0.webp",
+        "cut1": "assets/chanrich-lilac-cut1.webp"
+      }
+    },
+    {
+      "id": "chanrich-black-binding",
+      "brand": "CHANRICH",
+      "model": "Чёрные крепления",
+      "category": "bindings",
+      "tag": "Крепления для сноуборда",
+      "size": "L",
+      "flex": "",
+      "feature": "Перфорированные стрепы",
+      "price": 13800,
+      "desc": "Чёрные крепления CHANRICH с перфорированными стрепами, мягкой накладкой хайбэка и металлическими деталями.",
+      "spec": [
+        [
+          "Размер",
+          "L"
+        ],
+        [
+          "Цвет",
+          "Чёрный"
+        ],
+        [
+          "Тип фиксации",
+          "Два перфорированных стрепа"
+        ],
+        [
+          "Регулировка хайбэка",
+          "Есть"
+        ]
+      ],
+      "back": true,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/chanrich-black-binding-cut0.webp",
+        "cut1": "assets/chanrich-black-binding-cut1.webp"
+      }
+    },
+    {
+      "id": "chanrich-rich",
+      "brand": "CHANRICH",
+      "model": "RICH",
+      "category": "bindings",
+      "tag": "Крепления для сноуборда",
+      "size": "L / M / S",
+      "flex": "",
+      "feature": "Перфорированные стрепы",
+      "price": 11500,
+      "desc": "Белые крепления CHANRICH RICH с чёрными накладками хайбэка и базы, верхним и носочным перфорированными стрепами.",
+      "spec": [
+        [
+          "Размеры",
+          "L, M, S"
+        ],
+        [
+          "Цвет",
+          "Белый / чёрный"
+        ],
+        [
+          "Тип фиксации",
+          "Два перфорированных стрепа"
+        ],
+        [
+          "Регулировка хайбэка",
+          "Есть"
+        ]
+      ],
+      "back": true,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/chanrich-rich-cut0.webp",
+        "cut1": "assets/chanrich-rich-cut1.webp"
+      }
+    },
+    {
+      "id": "chanrich-black-lace-37",
+      "brand": "CHANRICH",
+      "model": "Чёрные / шнурки",
+      "category": "boots",
+      "tag": "Сноубордические ботинки",
+      "size": "EU 37",
+      "flex": "",
+      "feature": "Классическая шнуровка",
+      "price": 12700,
+      "desc": "Чёрные сноубордические ботинки CHANRICH с классической шнуровкой, металлическими крючками и белой промежуточной подошвой.",
+      "spec": [
+        [
+          "Размер",
+          "EU 37"
+        ],
+        [
+          "Шнуровка",
+          "Классическая"
+        ],
+        [
+          "Цвет",
+          "Чёрный / белый"
+        ]
+      ],
+      "back": false,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/chanrich-black-lace-37-cut0.webp"
+      }
+    },
+    {
+      "id": "chanrich-flat148",
+      "brand": "CHANRICH",
+      "model": "Flat 148",
+      "category": "boards",
+      "tag": "Snowboard / Flat",
+      "size": "148 см",
+      "flex": "4/10",
+      "feature": "Flat",
+      "price": 15000,
+      "desc": "Сноуборд CHANRICH ростовкой 148 см с плоским прогибом Flat, жёсткостью 4 и чёрно-жёлтой графикой.",
+      "spec": [
+        [
+          "Ростовка",
+          "148 см"
+        ],
+        [
+          "Жёсткость",
+          "4/10"
+        ],
+        [
+          "Прогиб",
+          "Flat"
+        ],
+        [
+          "Цвет",
+          "Чёрный / жёлтый"
+        ]
+      ],
+      "back": true,
+      "stock": "unknown",
+      "images": {
+        "cut0": "assets/chanrich-flat148-cut0.webp",
+        "cut1": "assets/chanrich-flat148-cut1.webp"
+      }
     }
   ]
 }
