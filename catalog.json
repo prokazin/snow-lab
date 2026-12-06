@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "id": "breakout",
+      "brand": "JOINT",
+      "model": "BREAKOUT",
+      "category": "boards",
+      "tag": "Freeride / Powder",
+      "size": "157 см",
+      "flex": "7,5/10",
+      "feature": "Powder Camber",
+      "price": 32000,
+      "desc": "Фрирайдная доска с широким носом и раздвоенным хвостом для глубокого снега.",
+      "spec": [
+        [
+          "Ростовка",
+          "157 см"
+        ],
+        [
+          "Жёсткость",
+          "7,5/10"
+        ],
+        [
+          "Прогиб",
+          "Powder Camber"
+        ],
+        [
+          "Конструкция",
+          "Sandwich"
+        ],
+        [
+          "Сердечник",
+          "Облегчённый деревянный"
+        ],
+        [
+          "Армирование",
+          "Карбоновые стрингеры, Tri-Axial"
+        ],
+        [
+          "Скользяк",
+          "Sintered Base"
+        ]
+      ],
+      "back": true,
+      "stock": "unknown"
+    },
+    {
+      "id": "warning",
+      "brand": "CHANRICH",
+      "model": "WARNING",
+      "category": "boards",
+      "tag": "All-Mountain",
+      "size": "156 см",
+      "flex": "4/10",
+      "feature": "Flat Rocker",
+      "price": 19000,
+      "desc": "Яркая универсальная доска с деревянным сердечником и мягкой жёсткостью.",
+      "spec": [
+        [
+          "Ростовка",
+          "156 см"
+        ],
+        [
+          "Жёсткость",
+          "4/10"
+        ],
+        [
+          "Прогиб",
+          "Flat Rocker"
+        ],
+        [
+          "Сердечник",
+          "Тополь"
+        ],
+        [
+          "Армирование",
+          "Стекловолокно"
+        ],
+        [
+          "Боковые стенки",
+          "PU"
+        ],
+        [
+          "Верхний слой",
+          "ABS"
+        ],
+        [
+          "Скользяк",
+          "Sintered Base"
+        ]
+      ],
+      "back": true,
+      "stock": "unknown"
+    },
+    {
+      "id": "first",
+      "brand": "CHANRICH",
+      "model": "FIRST",
+      "category": "boots",
+      "tag": "Snowboard boots",
+      "size": "EU 39",
+      "flex": "5/10",
+      "feature": "Шнурки",
+      "price": 12700,
+      "desc": "Чёрно-белые ботинки средней жёсткости с классической шнуровкой.",
+      "spec": [
+        [
+          "Размер",
+          "EU 39 / US 7"
+        ],
+        [
+          "MP",
+          "245 мм"
+        ],
+        [
+          "Жёсткость",
+          "5/10"
+        ],
+        [
+          "Шнуровка",
+          "Классическая"
+        ],
+        [
+          "Цвет",
+          "Чёрный / белый"
+        ]
+      ],
+      "back": false,
+      "stock": "unknown"
+    },
+    {
+      "id": "zow",
+      "brand": "CHANRICH",
+      "model": "Double ZOW",
+      "category": "boots",
+      "tag": "Snowboard boots",
+      "size": "EU 42",
+      "flex": "7/10",
+      "feature": "Double ZOW",
+      "price": 19990,
+      "desc": "Чёрно-белые ботинки с двойной системой быстрой шнуровки ZOW.",
+      "spec": [
+        [
+          "Размер",
+          "EU 42"
+        ],
+        [
+          "MP",
+          "265 мм"
+        ],
+        [
+          "Жёсткость",
+          "7/10"
+        ],
+        [
+          "Шнуровка",
+          "Double ZOW"
+        ],
+        [
+          "Цвет",
+          "Чёрный / белый / лайм"
+        ]
+      ],
+      "back": false,
+      "stock": "unknown"
+    }
+  ]
+}
